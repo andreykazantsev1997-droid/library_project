@@ -1,8 +1,8 @@
 FROM nginx:latest
 
-COPY nginx.conf /etc/nginx/nginx.conf
+RUN mkdir -p /app/staticfiles
 
-COPY html/ /user/share/nginx/html/
+COPY nginx.conf /etc/nginx/nginx.conf
 
 EXPOSE 80
 
