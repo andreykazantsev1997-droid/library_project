@@ -1,0 +1,58 @@
+[
+{
+    "model": "library.author",
+    "pk": 1,
+    "fields": {
+        "first_name": "Андрей",
+        "last_name": "Казанцев",
+        "birth_date": "1997-12-14"
+    }
+},
+{
+    "model": "library.author",
+    "pk": 2,
+    "fields": {
+        "first_name": "Фёдор",
+        "last_name": "Достоевский",
+        "birth_date": "1821-12-14"
+    }
+},
+{
+    "model": "library.author",
+    "pk": 3,
+    "fields": {
+        "first_name": "Андрей",
+        "last_name": "Казанцев",
+        "birth_date": "1997-12-14"
+    }
+},
+{
+    "model": "library.author",
+    "pk": 4,
+    "fields": {
+        "first_name": "Фёдор",
+        "last_name": "Достоевский",
+        "birth_date": "1822-12-14"
+    }
+},
+{
+    "model": "library.book",
+    "pk": 2,
+    "fields": {
+        "title": "Анна Каренина",
+        "publication_date": "1890-01-01",
+        "author": 4
+    }
+},
+{
+    "model": "library.book",
+    "pk": 3,
+    "fields": {
+        "title": "Преступления против времени",
+        "publication_date": "2001-01-01",
+        "author": 4
+    }
+}
+]
+
+
