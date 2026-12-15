@@ -5,7 +5,7 @@ on: [push, pull_request]
 jobs:
   lint:
     runs-on: unbuntu-latest
-    steprs:
+    steps:
       - name: Check out code
         uses: actions/checkout@v3
 
